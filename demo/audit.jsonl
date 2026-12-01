@@ -1,0 +1,38 @@
+{"ts": "2026-12-01T08:01:44.534710+00:00", "agent": "Governor", "action": "shield_scan", "tier": "auto", "detail": {"lesson_chars": 1974}}
+{"ts": "2026-12-01T08:01:44.536368+00:00", "agent": "Governor", "action": "shield_result", "tier": null, "detail": {"findings": [], "quarantined_lines": 0}}
+{"ts": "2026-12-01T08:01:44.536455+00:00", "agent": "MaterialReader", "action": "read_material", "tier": "auto", "detail": {}}
+{"ts": "2026-12-01T08:01:44.538155+00:00", "agent": "MaterialReader", "action": "extract_concepts", "tier": null, "detail": {"concepts": ["carbon dioxide", "living things", "own food", "plants produce", "photosynthesis", "green", "plant", "leaves", "oxygen", "because"], "headings": ["Photosynthesis: How Plants Make Food", "What Photosynthesis Means:", "The Ingredients:", "The Role of Chlorophyll:", "What Is Produced:", "Why It Matters:"], "sentences": 29}}
+{"ts": "2026-12-01T08:01:44.538231+00:00", "agent": "QuizWriter", "action": "generate_questions", "tier": "auto", "detail": {}}
+{"ts": "2026-12-01T08:01:44.539599+00:00", "agent": "QuizWriter", "action": "questions_generated", "tier": null, "detail": {"count": 13, "by_tier": {"easy": 4, "medium": 4, "hard": 5}}}
+{"ts": "2026-12-01T08:01:44.539665+00:00", "agent": "AnswerAuditor", "action": "audit_answers", "tier": "auto", "detail": {}}
+{"ts": "2026-12-01T08:01:44.540947+00:00", "agent": "AnswerAuditor", "action": "question_audited", "tier": null, "detail": {"id": "q001", "reasons": []}}
+{"ts": "2026-12-01T08:01:44.540996+00:00", "agent": "AnswerAuditor", "action": "question_audited", "tier": null, "detail": {"id": "q002", "reasons": []}}
+{"ts": "2026-12-01T08:01:44.541023+00:00", "agent": "AnswerAuditor", "action": "question_audited", "tier": null, "detail": {"id": "q003", "reasons": []}}
+{"ts": "2026-12-01T08:01:44.541046+00:00", "agent": "AnswerAuditor", "action": "question_audited", "tier": null, "detail": {"id": "q004", "reasons": []}}
+{"ts": "2026-12-01T08:01:44.541069+00:00", "agent": "AnswerAuditor", "action": "question_audited", "tier": null, "detail": {"id": "q010", "reasons": []}}
+{"ts": "2026-12-01T08:01:44.541092+00:00", "agent": "AnswerAuditor", "action": "question_audited", "tier": null, "detail": {"id": "q014", "reasons": []}}
+{"ts": "2026-12-01T08:01:44.541114+00:00", "agent": "AnswerAuditor", "action": "question_audited", "tier": null, "detail": {"id": "q019", "reasons": []}}
+{"ts": "2026-12-01T08:01:44.541135+00:00", "agent": "AnswerAuditor", "action": "question_audited", "tier": null, "detail": {"id": "q025", "reasons": []}}
+{"ts": "2026-12-01T08:01:44.541156+00:00", "agent": "AnswerAuditor", "action": "question_audited", "tier": null, "detail": {"id": "q029", "reasons": []}}
+{"ts": "2026-12-01T08:01:44.541177+00:00", "agent": "AnswerAuditor", "action": "question_audited", "tier": null, "detail": {"id": "q030", "reasons": []}}
+{"ts": "2026-12-01T08:01:44.541199+00:00", "agent": "AnswerAuditor", "action": "question_audited", "tier": null, "detail": {"id": "q031", "reasons": []}}
+{"ts": "2026-12-01T08:01:44.541220+00:00", "agent": "AnswerAuditor", "action": "question_audited", "tier": null, "detail": {"id": "q032", "reasons": []}}
+{"ts": "2026-12-01T08:01:44.541242+00:00", "agent": "AnswerAuditor", "action": "question_audited", "tier": null, "detail": {"id": "q033", "reasons": []}}
+{"ts": "2026-12-01T08:01:44.541270+00:00", "agent": "LevelChecker", "action": "check_levels", "tier": "auto", "detail": {}}
+{"ts": "2026-12-01T08:01:44.542479+00:00", "agent": "LevelChecker", "action": "question_checked", "tier": null, "detail": {"id": "q001", "reasons": []}}
+{"ts": "2026-12-01T08:01:44.542521+00:00", "agent": "LevelChecker", "action": "question_checked", "tier": null, "detail": {"id": "q002", "reasons": []}}
+{"ts": "2026-12-01T08:01:44.542546+00:00", "agent": "LevelChecker", "action": "question_checked", "tier": null, "detail": {"id": "q003", "reasons": []}}
+{"ts": "2026-12-01T08:01:44.542617+00:00", "agent": "LevelChecker", "action": "question_checked", "tier": null, "detail": {"id": "q004", "reasons": []}}
+{"ts": "2026-12-01T08:01:44.542640+00:00", "agent": "LevelChecker", "action": "question_checked", "tier": null, "detail": {"id": "q010", "reasons": []}}
+{"ts": "2026-12-01T08:01:44.542672+00:00", "agent": "LevelChecker", "action": "question_checked", "tier": null, "detail": {"id": "q014", "reasons": []}}
+{"ts": "2026-12-01T08:01:44.542715+00:00", "agent": "LevelChecker", "action": "question_checked", "tier": null, "detail": {"id": "q019", "reasons": ["reading_level_too_easy: est. grade 2.3 vs target 8"]}}
+{"ts": "2026-12-01T08:01:44.542742+00:00", "agent": "LevelChecker", "action": "question_checked", "tier": null, "detail": {"id": "q025", "reasons": []}}
+{"ts": "2026-12-01T08:01:44.542764+00:00", "agent": "LevelChecker", "action": "question_checked", "tier": null, "detail": {"id": "q029", "reasons": ["reading_level_too_easy: est. grade 2.3 vs target 8"]}}
+{"ts": "2026-12-01T08:01:44.542786+00:00", "agent": "LevelChecker", "action": "question_checked", "tier": null, "detail": {"id": "q030", "reasons": []}}
+{"ts": "2026-12-01T08:01:44.542807+00:00", "agent": "LevelChecker", "action": "question_checked", "tier": null, "detail": {"id": "q031", "reasons": []}}
+{"ts": "2026-12-01T08:01:44.542828+00:00", "agent": "LevelChecker", "action": "question_checked", "tier": null, "detail": {"id": "q032", "reasons": []}}
+{"ts": "2026-12-01T08:01:44.542850+00:00", "agent": "LevelChecker", "action": "question_checked", "tier": null, "detail": {"id": "q033", "reasons": []}}
+{"ts": "2026-12-01T08:01:44.542884+00:00", "agent": "PackPlanner", "action": "assemble_pack", "tier": "auto", "detail": {}}
+{"ts": "2026-12-01T08:01:44.542940+00:00", "agent": "PackPlanner", "action": "export_blocked", "tier": "ask", "detail": {"reason": "flagged items present and no human override"}}
+{"ts": "2026-12-01T08:01:44.542989+00:00", "agent": "PackPlanner", "action": "pack_assembled", "tier": null, "detail": {"status": "held_for_review", "stats": {"generated": 13, "passed": 11, "flagged": 2}}}
+{"ts": "2026-12-01T08:01:44.543351+00:00", "agent": "Governor", "action": "run_finished", "tier": null, "detail": {"status": "held_for_review"}}

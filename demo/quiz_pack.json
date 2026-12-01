@@ -1,0 +1,199 @@
+{
+  "title": "QuizForge Quiz Pack",
+  "generated_by": "QuizForge agent squad (extractive, deterministic)",
+  "target_grade": 8,
+  "status": "held_for_review",
+  "stats": {
+    "generated": 13,
+    "passed": 11,
+    "flagged": 2
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "tier": "easy",
+      "kind": "multiple_choice",
+      "subtype": "cloze",
+      "prompt": "Plants take in _____ through tiny pores called stomata.",
+      "answer": "carbon dioxide",
+      "concept": "carbon dioxide",
+      "source_sentence": "Plants take in carbon dioxide through tiny pores called stomata.",
+      "options": [
+        "living things",
+        "own food",
+        "plants produce",
+        "carbon dioxide"
+      ]
+    },
+    {
+      "id": "q002",
+      "tier": "easy",
+      "kind": "multiple_choice",
+      "subtype": "cloze",
+      "prompt": "Without photosynthesis, most _____ could not survive.",
+      "answer": "living things",
+      "concept": "living things",
+      "source_sentence": "Without photosynthesis, most living things could not survive.",
+      "options": [
+        "own food",
+        "plants produce",
+        "living things",
+        "photosynthesis"
+      ]
+    },
+    {
+      "id": "q003",
+      "tier": "easy",
+      "kind": "multiple_choice",
+      "subtype": "cloze",
+      "prompt": "Plants are living things that can make their _____.",
+      "answer": "own food",
+      "concept": "own food",
+      "source_sentence": "Plants are living things that can make their own food.",
+      "options": [
+        "own food",
+        "plants produce",
+        "photosynthesis",
+        "green"
+      ]
+    },
+    {
+      "id": "q004",
+      "tier": "easy",
+      "kind": "multiple_choice",
+      "subtype": "cloze",
+      "prompt": "Glucose is a sugar that _____ during photosynthesis.",
+      "answer": "plants produce",
+      "concept": "plants produce",
+      "source_sentence": "Glucose is a sugar that plants produce during photosynthesis.",
+      "options": [
+        "plants produce",
+        "photosynthesis",
+        "green",
+        "plant"
+      ]
+    },
+    {
+      "id": "q010",
+      "tier": "medium",
+      "kind": "multiple_choice",
+      "subtype": "cloze",
+      "prompt": "_____ matters because nearly all life on Earth depends on it.",
+      "answer": "photosynthesis",
+      "concept": "photosynthesis",
+      "source_sentence": "Photosynthesis matters because nearly all life on Earth depends on it.",
+      "options": [
+        "photosynthesis",
+        "green",
+        "plant",
+        "leaves"
+      ]
+    },
+    {
+      "id": "q014",
+      "tier": "medium",
+      "kind": "multiple_choice",
+      "subtype": "cloze",
+      "prompt": "Chlorophyll is the _____ pigment found in the leaves of plants.",
+      "answer": "green",
+      "concept": "green",
+      "source_sentence": "Chlorophyll is the green pigment found in the leaves of plants.",
+      "options": [
+        "plant",
+        "green",
+        "leaves",
+        "oxygen"
+      ]
+    },
+    {
+      "id": "q025",
+      "tier": "medium",
+      "kind": "multiple_choice",
+      "subtype": "cloze",
+      "prompt": "The process also keeps the level of _____ in the air steady.",
+      "answer": "oxygen",
+      "concept": "oxygen",
+      "source_sentence": "The process also keeps the level of oxygen in the air steady.",
+      "options": [
+        "because",
+        "carbon dioxide",
+        "oxygen",
+        "living things"
+      ]
+    },
+    {
+      "id": "q030",
+      "tier": "hard",
+      "kind": "short_answer",
+      "subtype": "definition",
+      "prompt": "What is Photosynthesis?",
+      "answer": "The process by which green plants make their own food.",
+      "concept": "photosynthesis",
+      "source_sentence": "Photosynthesis is the process by which green plants make their own food."
+    },
+    {
+      "id": "q031",
+      "tier": "hard",
+      "kind": "short_answer",
+      "subtype": "definition",
+      "prompt": "What is Oxygen?",
+      "answer": "A gas that is released into the air as a byproduct.",
+      "concept": "oxygen",
+      "source_sentence": "Oxygen is a gas that is released into the air as a byproduct."
+    },
+    {
+      "id": "q032",
+      "tier": "hard",
+      "kind": "short_answer",
+      "subtype": "reason",
+      "prompt": "Based on the lesson, give the reason for this fact: \"Leaves look green.\"",
+      "answer": "Because chlorophyll reflects green light.",
+      "concept": "",
+      "source_sentence": "Leaves look green because chlorophyll reflects green light."
+    },
+    {
+      "id": "q033",
+      "tier": "hard",
+      "kind": "short_answer",
+      "subtype": "reason",
+      "prompt": "Based on the lesson, give the reason for this fact: \"Plants release oxygen.\"",
+      "answer": "Because they produce more than they need.",
+      "concept": "",
+      "source_sentence": "Plants release oxygen because they produce more than they need."
+    }
+  ],
+  "answer_key": {
+    "q001": "carbon dioxide",
+    "q002": "living things",
+    "q003": "own food",
+    "q004": "plants produce",
+    "q010": "photosynthesis",
+    "q014": "green",
+    "q025": "oxygen",
+    "q030": "The process by which green plants make their own food.",
+    "q031": "A gas that is released into the air as a byproduct.",
+    "q032": "Because chlorophyll reflects green light.",
+    "q033": "Because they produce more than they need."
+  },
+  "remediation": [
+    {
+      "id": "q019",
+      "prompt": "Some glucose is stored in the _____ as starch for later use.",
+      "concept": "plant",
+      "reasons": [
+        "reading_level_too_easy: est. grade 2.3 vs target 8"
+      ],
+      "note": "Held out of the student pack — teacher review required before use."
+    },
+    {
+      "id": "q029",
+      "prompt": "What is Carbon dioxide?",
+      "concept": "carbon dioxide",
+      "reasons": [
+        "reading_level_too_easy: est. grade 2.3 vs target 8"
+      ],
+      "note": "Held out of the student pack — teacher review required before use."
+    }
+  ],
+  "shield_findings": []
+}
